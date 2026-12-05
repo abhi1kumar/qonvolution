@@ -23,7 +23,7 @@
 
 Feel free to use this website template. If you find this useful for your work please cite:
 ```
-@article{kumar2025qonvolution,
+@article{kumar2025cccn,
     title={Beyond Primitive Bloat: High-Fidelity Gaussian Splatting via Coordinate-Convolution Neural Network},
     author={Kumar, Abhinav and Aumentado-Armstrong*, Tristan and Valkov*, Lazar and Sharma, Gopal and Levinshtein, Alex and Grzeszczuk, Radek and Kumar, Suren},
     journal={arXiv preprint arXiv:2512.12898},
